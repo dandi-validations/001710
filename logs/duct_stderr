@@ -1,0 +1,171 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:49:24,799 [    INFO] Validating 139 files
+2026-12-16 02:49:34,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:34,985 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,079 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,187 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,204 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,661 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,685 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:35,824 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:49:37,979 [    INFO] [1/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:37,997 [    INFO] [2/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:37,999 [    INFO] [3/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:38,042 [    INFO] [4/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:38,421 [    INFO] [5/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:38,588 [    INFO] [6/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:38,650 [    INFO] [7/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:38,778 [    INFO] [8/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:43,822 [    INFO] [9/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,057 [    INFO] [10/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,285 [    INFO] [11/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,433 [    INFO] [12/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,440 [    INFO] [13/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,657 [    INFO] [14/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,662 [    INFO] [15/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:44,835 [    INFO] [16/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:49,339 [    INFO] [17/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:49,623 [    INFO] [18/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:50,002 [    INFO] [19/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:50,636 [    INFO] [20/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:50,860 [    INFO] [21/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:50,956 [    INFO] [22/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:51,020 [    INFO] [23/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:51,174 [    INFO] [24/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:54,849 [    INFO] [25/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:55,052 [    INFO] [26/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:55,630 [    INFO] [27/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:56,042 [    INFO] [28/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:56,714 [    INFO] [29/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:49:56,860 [    INFO] [30/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:00,363 [    INFO] [31/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:00,576 [    INFO] [32/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:04,119 [    INFO] [33/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:04,271 [    INFO] [34/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:04,292 [    INFO] [35/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:04,318 [    INFO] [36/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:05,207 [    INFO] [37/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:05,324 [    INFO] [38/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:08,240 [    INFO] [39/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:08,916 [    INFO] [40/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:09,691 [    INFO] [41/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:10,291 [    INFO] [42/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:11,191 [    INFO] [43/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:11,312 [    INFO] [44/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:12,453 [    INFO] [45/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:13,557 [    INFO] [46/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:13,793 [    INFO] [47/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:14,615 [    INFO] [48/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:15,876 [    INFO] [49/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:19,280 [    INFO] [50/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:19,902 [    INFO] [51/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:20,171 [    INFO] [52/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:20,213 [    INFO] [53/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:20,240 [    INFO] [54/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:21,038 [    INFO] [55/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:21,453 [    INFO] [56/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:21,741 [    INFO] [57/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:24,865 [    INFO] [58/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:25,168 [    INFO] [59/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:25,659 [    INFO] [60/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:26,147 [    INFO] [61/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:26,813 [    INFO] [62/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:27,290 [    INFO] [63/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan1-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:27,395 [    INFO] [64/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:27,780 [    INFO] [65/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:31,023 [    INFO] [66/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:31,203 [    INFO] [67/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:35,031 [    INFO] [68/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:35,752 [    INFO] [69/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:36,162 [    INFO] [70/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:36,349 [    INFO] [71/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:36,686 [    INFO] [72/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:36,791 [    INFO] [73/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:36,932 [    INFO] [74/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:36,998 [    INFO] [75/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:40,706 [    INFO] [76/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:41,627 [    INFO] [77/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:42,111 [    INFO] [78/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:42,300 [    INFO] [79/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:42,710 [    INFO] [80/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:42,739 [    INFO] [81/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:42,922 [    INFO] [82/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:43,556 [    INFO] [83/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:46,080 [    INFO] [84/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:47,445 [    INFO] [85/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:50,148 [    INFO] [86/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:50,792 [    INFO] [87/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:50,951 [    INFO] [88/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:51,564 [    INFO] [89/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:52,170 [    INFO] [90/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:52,215 [    INFO] [91/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:53,399 [    INFO] [92/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:53,479 [    INFO] [93/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:50:56,265 [    INFO] [94/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:56,833 [    INFO] [95/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:57,142 [    INFO] [96/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:50:57,602 [    INFO] [97/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:00,835 [    INFO] [98/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:02,332 [    INFO] [99/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:02,375 [    INFO] [100/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:03,338 [    INFO] [101/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:04,356 [    INFO] [102/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:05,553 [    INFO] [103/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:06,444 [    INFO] [104/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:06,460 [    INFO] [105/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:09,551 [    INFO] [106/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:10,901 [    INFO] [107/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:11,228 [    INFO] [108/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:12,376 [    INFO] [109/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:13,418 [    INFO] [110/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:14,264 [    INFO] [111/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:14,963 [    INFO] [112/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:15,318 [    INFO] [113/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:16,733 [    INFO] [114/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan1-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:17,358 [    INFO] [115/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:17,902 [    INFO] [116/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:18,675 [    INFO] [117/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-16 02:51:19,108 [    INFO] [118/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:19,554 [    INFO] [119/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:20,080 [    INFO] [120/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:20,562 [    INFO] [121/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:23,029 [    INFO] [122/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:24,719 [    INFO] [123/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:24,908 [    INFO] [124/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:24,951 [    INFO] [125/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:25,030 [    INFO] [126/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:25,574 [    INFO] [127/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:26,045 [    INFO] [128/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:26,842 [    INFO] [129/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:29,631 [    INFO] [130/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:30,390 [    INFO] [131/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:30,965 [    INFO] [132/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:31,082 [    INFO] [133/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:31,442 [    INFO] [134/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:31,461 [    INFO] [135/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:31,895 [    INFO] [136/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:32,648 [    INFO] [137/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:35,801 [    INFO] [138/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:35,981 [    INFO] [139/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-16 02:51:37,128 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1873
+By severity:
+  WARNING: 1734
+  INFO: 139
+By validator:
+  nwbinspector: 1734
+  dandi: 139
+By standard:
+  N/A: 1734
+  DANDI-LAYOUT: 139
+2026-12-16 02:51:37,131 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.49.22Z-4024.log
+2026-12-16 02:51:37,741 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.51.37Z-35440.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
