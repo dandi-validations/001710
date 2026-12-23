@@ -1,0 +1,388 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-23T14:22:19+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-23T14:22:19+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001710 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001710 --output ./derivatives bash './code/run.sh' '.' '001710' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001710/draft/dandiset.yaml?versionId=NQBTrjXuGdYKx6xL9W0_UyVH19b9GNQT'"...
+2026-12-23T14:22:19+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001710 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-1/sub-Cre-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-2/sub-Cre-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-3/sub-Cre-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-4/sub-Cre-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-5/sub-Cre-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-6/sub-Cre-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Cre-7/sub-Cre-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan1-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan1-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001710/sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 139)
+Registered 139 of 139 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001710 (--missing-file-content=stream, -J 8) ===
+2026-12-23 14:22:26,447 [    INFO] Validating 139 files
+2026-12-23 14:22:40,222 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:40,280 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:41,109 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:41,137 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:41,215 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:41,241 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:43,331 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:44,144 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:22:46,321 [    INFO] [1/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:46,323 [    INFO] [2/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:46,958 [    INFO] [3/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:47,259 [    INFO] [4/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:47,431 [    INFO] [5/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:47,512 [    INFO] [6/139] sub-Ctrl-8/sub-Ctrl-8_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:22:51,906 [    INFO] [7/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:22:53,164 [    INFO] [8/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:02,792 [    INFO] [9/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:03,219 [    INFO] [10/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:03,505 [    INFO] [11/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:03,540 [    INFO] [12/139] sub-SparseKO-6/sub-SparseKO-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:03,623 [    INFO] [13/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:03,975 [    INFO] [14/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:09,149 [    INFO] [15/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:11,485 [    INFO] [16/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:14,083 [    INFO] [17/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:14,611 [    INFO] [18/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:15,104 [    INFO] [19/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:15,183 [    INFO] [20/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:18,849 [    INFO] [21/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:19,141 [    INFO] [22/139] sub-SparseKO-2/sub-SparseKO-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:20,180 [    INFO] [23/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day3-scan1-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:25,683 [    INFO] [24/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:26,355 [    INFO] [25/139] sub-Ctrl-2/sub-Ctrl-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:30,699 [    INFO] [26/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:30,716 [    INFO] [27/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:30,844 [    INFO] [28/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:31,357 [    INFO] [29/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:31,481 [    INFO] [30/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:31,827 [    INFO] [31/139] sub-Ctrl-7/sub-Ctrl-7_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:37,484 [    INFO] [32/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:37,565 [    INFO] [33/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:42,009 [    INFO] [34/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:42,357 [    INFO] [35/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:42,423 [    INFO] [36/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:42,425 [    INFO] [37/139] sub-Cre-2/sub-Cre-2_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:47,430 [    INFO] [38/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:48,617 [    INFO] [39/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:53,373 [    INFO] [40/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:53,637 [    INFO] [41/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:54,160 [    INFO] [42/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:54,428 [    INFO] [43/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:23:58,374 [    INFO] [44/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:58,644 [    INFO] [45/139] sub-SparseKO-3/sub-SparseKO-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:23:58,961 [    INFO] [46/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:00,137 [    INFO] [47/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:05,397 [    INFO] [48/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:05,736 [    INFO] [49/139] sub-Cre-3/sub-Cre-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:06,125 [    INFO] [50/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:10,211 [    INFO] [51/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:10,227 [    INFO] [52/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:10,438 [    INFO] [53/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:10,643 [    INFO] [54/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:11,469 [    INFO] [55/139] sub-Ctrl-9/sub-Ctrl-9_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:16,505 [    INFO] [56/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:17,162 [    INFO] [57/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:17,294 [    INFO] [58/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:21,347 [    INFO] [59/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:21,388 [    INFO] [60/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:22,004 [    INFO] [61/139] sub-Ctrl-5/sub-Ctrl-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:27,138 [    INFO] [62/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:28,117 [    INFO] [63/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:31,305 [    INFO] [64/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:32,497 [    INFO] [65/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:33,116 [    INFO] [66/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:33,343 [    INFO] [67/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:33,521 [    INFO] [68/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:36,757 [    INFO] [69/139] sub-SparseKO-7/sub-SparseKO-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:24:38,898 [    INFO] [70/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:39,538 [    INFO] [71/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:42,879 [    INFO] [72/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:43,976 [    INFO] [73/139] sub-Cre-5/sub-Cre-5_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:44,864 [    INFO] [74/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:45,320 [    INFO] [75/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:48,303 [    INFO] [76/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:48,472 [    INFO] [77/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:50,391 [    INFO] [78/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:51,256 [    INFO] [79/139] sub-Cre-6/sub-Cre-6_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:54,311 [    INFO] [80/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:55,508 [    INFO] [81/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:56,078 [    INFO] [82/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:57,183 [    INFO] [83/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:57,948 [    INFO] [84/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:24:59,767 [    INFO] [85/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:01,693 [    INFO] [86/139] sub-Ctrl-4/sub-Ctrl-4_ses-ymaze-day1-scan1-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:02,788 [    INFO] [87/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:05,537 [    INFO] [88/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:06,131 [    INFO] [89/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:06,964 [    INFO] [90/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:08,920 [    INFO] [91/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:09,177 [    INFO] [92/139] sub-Ctrl-6/sub-Ctrl-6_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:10,992 [    INFO] [93/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:13,406 [    INFO] [94/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:14,118 [    INFO] [95/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:17,066 [    INFO] [96/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:17,317 [    INFO] [97/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:18,179 [    INFO] [98/139] sub-Cre-1/sub-Cre-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:20,498 [    INFO] [99/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:20,848 [    INFO] [100/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:22,433 [    INFO] [101/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:24,849 [    INFO] [102/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:25,740 [    INFO] [103/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:28,785 [    INFO] [104/139] sub-Cre-7/sub-Cre-7_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:33,862 [    INFO] [105/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:34,865 [    INFO] [106/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:36,949 [    INFO] [107/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:36,957 [    INFO] [108/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:37,300 [    INFO] [109/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:38,669 [    INFO] [110/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:40,619 [    INFO] [111/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day2-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:40,908 [    INFO] [112/139] sub-SparseKO-5/sub-SparseKO-5_ses-ymaze-day1-scan0-novel-arm1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:45,202 [    INFO] [113/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day0-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:46,400 [    INFO] [114/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day3-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:48,705 [    INFO] [115/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day4-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:48,730 [    INFO] [116/139] sub-Cre-4/sub-Cre-4_ses-ymaze-day5-scan0-novel-arm1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:53,744 [    INFO] [117/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:55,303 [    INFO] [118/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:57,068 [    INFO] [119/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:57,994 [    INFO] [120/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:25:59,878 [    INFO] [121/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:25:59,922 [    INFO] [122/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:00,756 [    INFO] [123/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:01,442 [    INFO] [124/139] sub-SparseKO-4/sub-SparseKO-4_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:05,807 [    INFO] [125/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:07,249 [    INFO] [126/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:08,889 [    INFO] [127/139] sub-Ctrl-3/sub-Ctrl-3_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:13,757 [    INFO] [128/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:16,624 [    INFO] [129/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:18,135 [    INFO] [130/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:18,306 [    INFO] [131/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:18,337 [    INFO] [132/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day5-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:18,636 [    INFO] [133/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:20,095 [    INFO] [134/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day3-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:21,823 [    INFO] [135/139] sub-SparseKO-1/sub-SparseKO-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 16 issues
+2026-12-23 14:26:25,196 [    INFO] [136/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day1-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:28,168 [    INFO] [137/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day0-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:29,258 [    INFO] [138/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day2-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:29,856 [    INFO] [139/139] sub-Ctrl-1/sub-Ctrl-1_ses-ymaze-day4-scan0-novel-arm-1_behavior+ophys.nwb: 11 issues
+2026-12-23 14:26:31,248 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1873
+By severity:
+  WARNING: 1734
+  INFO: 139
+By validator:
+  nwbinspector: 1734
+  dandi: 139
+By standard:
+  N/A: 1734
+  DANDI-LAYOUT: 139
+2026-12-23 14:26:31,254 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.22.24Z-4283.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-23 14:26:32,052 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.26.32Z-35861.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001710/001710/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001710/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-23T14:26:36+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001710 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001710 --output ./derivatives bash './code/run.sh' '.' '001710' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001710/draft/dandiset.yaml?versionId=NQBTrjXuGdYKx6xL9W0_UyVH19b9GNQT'
+Log files location: ./logs/duct_
+Wall Clock Time: 257.645 sec
+Memory Peak Usage (RSS): 2.6 GB
+Memory Average Usage (RSS): 2.2 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 113.3 GB
+Memory Peak Percentage: 14.40%
+Memory Average Percentage: 12.55%
+CPU Peak Usage: 512.70%
+Average CPU Usage: 104.69%
+
